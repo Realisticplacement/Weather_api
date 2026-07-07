@@ -1,0 +1,62 @@
+GDF_H_TASK: Assignment: Build a Smart Weather-Based Recommendation API
+Objective
+Build a backend API that integrates with an external weather service and transforms raw data into meaningful recommendations for users.
+You will integrate with:
+ OpenWeather
+Problem Statement
+Users don’t just need weather data — they need actionable insights.
+Your task is to build an API that:
+Fetches real-time weather data
+Processes it
+Returns human-friendly recommendations
+Requirements
+1. Create a GET endpoint
+GET /api/weather-advice?city=Calabar
+2. Integrate External API
+Fetch weather data from OpenWeather API
+You must handle:
+API key securely (environment variables)
+External request errors (timeouts, invalid city, etc.)
+3. Process the Response (CORE TASK)
+Do NOT return raw data.
+Transform it into something useful:
+Example logic (you can expand):
+If temperature > 30°C → “Stay hydrated and avoid too much sun”
+If raining → “Carry an umbrella”
+If windy → “Be cautious when driving”
+If cold → “Wear warm clothes”
+4. Your API Response Format
+{
+ "city": "Calabar",
+ "temperature": 32,
+ "condition": "Cloudy",
+ "advice": [
+   "Stay hydrated",
+   "Wear light clothes"
+ ]
+}
+Bonus (to push better students)
+Cache the API response for 10 minutes (avoid unnecessary external calls)
+Allow multiple cities:
+
+ GET /api/weather-advice?city=Calabar,Lagos,Abuja
+
+
+Add unit conversion (Celsius ↔ Fahrenheit)
+Constraints
+Do NOT return raw API response
+Your code must be clean and structured
+Handle edge cases:
+Invalid city
+API failure
+Missing query param
+
+What you should Learn in these task
+This task helps you understand:
+API integration (real-world usage)
+Request/response lifecycle
+Error handling
+Data transformation 
+Backend decision-making
+Deployment and make sure your endpoint is working on production.
+
